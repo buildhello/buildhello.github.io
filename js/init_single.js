@@ -11,7 +11,7 @@ var sticky = navbar.offsetTop;
 function stickyNavigation() {
 if ((window.pageYOffset >= sticky) && (navbar !== null)) {
 navbar.classList.add("sticky");
-} 
+}
 if ((window.pageYOffset <= sticky) && (navbar !== null)) {
 navbar.classList.remove("sticky");
 }//end sticky_home nav

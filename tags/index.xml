@@ -385,6 +385,20 @@
 				<description></description>
 			</item>
 			<item>
+				<title>Author</title>
+				<link>https://buildhello.ca/tags/author/</link>
+				<pubDate>Sat, 19 Mar 2022 00:00:00 +0000</pubDate>
+				<guid>https://buildhello.ca/tags/author/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>March</title>
+				<link>https://buildhello.ca/tags/march/</link>
+				<pubDate>Sat, 19 Mar 2022 00:00:00 +0000</pubDate>
+				<guid>https://buildhello.ca/tags/march/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>News</title>
 				<link>https://buildhello.ca/tags/news/</link>
 				<pubDate>Fri, 18 Feb 2022 00:00:00 +0000</pubDate>
@@ -434,7 +448,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Wordpress</title>
+				<title>WordPress</title>
 				<link>https://buildhello.ca/tags/wordpress/</link>
 				<pubDate>Mon, 22 Nov 2021 00:00:00 +0000</pubDate>
 				<guid>https://buildhello.ca/tags/wordpress/</guid>
