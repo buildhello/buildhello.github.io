@@ -9,7 +9,7 @@ iframe.src="https://docs.google.com/forms/d/e/1FAIpQLScz3s3WI6_oz2CnrsSyo4rZZac7
 
 iframe.setAttribute("width", "100%");
 iframe.setAttribute("height", "1783");
-iframe.setAttribute("frameborder", "0"); 
+iframe.setAttribute("frameborder", "0");
 iframe.setAttribute("marginheight", "0");
 iframe.setAttribute("marginwidth", "0");
 iframe.innerHTML = "<p style=\"width:100%;text-align:center;color:#ffffff;\">Loading…</p>";
@@ -21,3 +21,18 @@ console.log(`Survey button clicked, but javascript could not find div with id 's
 } //end if surveyIframe
 
 }); //end on click
+
+let turnstilePassed = false;
+
+window.onTurnstileSuccess = function(token) {
+turnstilePassed = true;
+document.getElementById('sib-form').submit(); // auto-submit after passing
+};
+
+document.getElementById('sib-form').addEventListener('submit', function(e) {
+  if (!turnstilePassed) {
+    e.preventDefault();
+    e.stopImmediatePropagation();
+  }
+  // if turnstilePassed is true, do nothing — the form submits normally to the action URL
+}, true);
