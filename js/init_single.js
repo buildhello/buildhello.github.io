@@ -66,6 +66,12 @@ const existingScript = document.getElementById('sibforms-main');
 
 if (!existingScript) {
 
+let turnstilePassed = false;
+
+window.onTurnstileSuccess = function(token) {
+turnstilePassed = true;
+};
+
 setTimeout(() => {
 const brevo = document.getElementById("brevoSignup");
 brevo.style.visibility = "visible";
@@ -73,6 +79,14 @@ brevo.style.visibility = "visible";
 document.getElementById("brevoClose")?.addEventListener("click", () => {
 brevo.style.visibility = "hidden";
 }); //end on click
+
+document.getElementById('sib-form')?.addEventListener('submit', function(e) {
+  if (!turnstilePassed) {
+    e.preventDefault();
+    e.stopImmediatePropagation();
+  }
+  // if turnstilePassed is true, do nothing — the form submits normally to the action URL
+}, true);
 
 }, "500");
 

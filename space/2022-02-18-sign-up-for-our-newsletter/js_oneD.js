@@ -26,7 +26,6 @@ let turnstilePassed = false;
 
 window.onTurnstileSuccess = function(token) {
 turnstilePassed = true;
-document.getElementById('sib-form').submit(); // auto-submit after passing
 };
 
 document.getElementById('sib-form').addEventListener('submit', function(e) {
